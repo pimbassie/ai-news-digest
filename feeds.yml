@@ -1,0 +1,13 @@
+feeds:
+  - name: OpenAI Blog
+    url: https://openai.com/blog/rss.xml
+  - name: Google DeepMind
+    url: https://deepmind.google/discover/blog/rss.xml
+  - name: Anthropic
+    url: https://www.anthropic.com/news/rss.xml
+  - name: arXiv cs.AI
+    url: http://export.arxiv.org/rss/cs.AI
+  - name: arXiv cs.LG
+    url: http://export.arxiv.org/rss/cs.LG
+  - name: Hacker News (AI)
+    url: https://hnrss.org/newest?q=AI
